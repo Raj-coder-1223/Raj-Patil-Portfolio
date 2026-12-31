@@ -17,7 +17,7 @@ export const portfolioData = {
             "AI/ML",
             "Firebase",
         ],
-        profileImage: "/profile.jpg",
+        profileImage: "/profile.png",
         resumeUrl: "/resume.pdf",
     },
 
